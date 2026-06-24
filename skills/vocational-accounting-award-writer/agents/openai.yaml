@@ -1,0 +1,4 @@
+interface:
+  display_name: "中高职财会教学成果申报"
+  short_description: "修改申报书并同步输出简版说明、核验清单和图表"
+  default_prompt: "使用 $vocational-accounting-award-writer 修改我的申报书，统一三级序号，并同步输出简版修改说明与提交前核验清单。"

@@ -1,0 +1,26 @@
+{
+  "package": "teaching-achievement-skills",
+  "version": "1.1.0",
+  "release_date": "2026-06-10",
+  "language": "zh-CN",
+  "components": [
+    {
+      "name": "vocational-accounting-award-writer",
+      "version": "1.1.0",
+      "entrypoint": "skills/vocational-accounting-award-writer/SKILL.md"
+    },
+    {
+      "name": "teaching-achievement-diagram-designer",
+      "version": "1.1.0",
+      "entrypoint": "skills/teaching-achievement-diagram-designer/SKILL.md"
+    }
+  ],
+  "requirements": {
+    "python": ">=3.9",
+    "node": ">=18",
+    "browser": "Google Chrome",
+    "python_packages": ["python-docx"],
+    "node_packages": ["playwright"],
+    "optional_tools": ["image generation plugin or built-in image_gen"]
+  }
+}

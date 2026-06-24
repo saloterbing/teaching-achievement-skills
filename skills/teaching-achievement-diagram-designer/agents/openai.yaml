@@ -1,0 +1,4 @@
+interface:
+  display_name: "教学成果机制图设计"
+  short_description: "调用生图构图并叠加可编辑中文机制图"
+  default_prompt: "使用 $teaching-achievement-diagram-designer 根据终稿调用生图工具形成论文式构图，再叠加可编辑中文标签，生成框架图、机制图和方案图。"
